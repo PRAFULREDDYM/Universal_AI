@@ -1,0 +1,42 @@
+# ===========================================
+# System / Environment
+# ===========================================
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# ===========================================
+# Secrets
+# ===========================================
+.env
+*.env
+backend/.env
+
+# ===========================================
+# Dependencies
+# ===========================================
+frontend/node_modules/
+
+# ===========================================
+# Build Artifacts
+# ===========================================
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# ===========================================
+# Large Data & Cache
+# ===========================================
+ml_engine/datasets/
+f1_cache/
+ml_engine/f1_cache/
+ml_engine/runs/
+
+# ===========================================
+# Binary Models (reproducible via training scripts)
+# ===========================================
+*.pt
+backend/app/models/*.pkl
+backend/app/models/*.keras
+backend/app/models/*.h5

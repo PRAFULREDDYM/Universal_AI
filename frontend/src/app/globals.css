@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 248, 250, 252;
+  --background-end-rgb: 255, 255, 255;
+  --cursor-size: 12px;
+}
+
+/* Custom Theme Extension for Animation */
+@theme {
+  --animate-blob: blob 7s infinite;
+  
+  @keyframes blob {
+    0% { transform: translate(0px, 0px) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+    100% { transform: translate(0px, 0px) scale(1); }
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, rgb(var(--background-start-rgb)), rgb(var(--background-end-rgb)));
+  min-height: 100vh;
+}
+
+@layer utilities {
+  /* The "Clean Card" look */
+  .clean-card {
+    @apply bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100;
+  }
+  
+  /* The Input Area look */
+  .clean-input {
+    @apply bg-transparent border-none outline-none text-gray-700 text-lg placeholder-gray-400 resize-none;
+  }
+
+  /* The Black Button */
+  .black-btn {
+    @apply bg-black text-white rounded-full px-6 py-3 font-medium hover:bg-gray-800 transition-all;
+  }
+  
+  /* Manual Utility for Animation Delay */
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+}

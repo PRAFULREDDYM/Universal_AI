@@ -1,0 +1,2 @@
+# Keep this directory in git; model files (*.pkl, *.keras, *.h5, *.pt) are ignored.
+# Run ml_engine training scripts to regenerate artifacts.
